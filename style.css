@@ -1,0 +1,487 @@
+/* STYLE SECTIONING TAGS */
+html {
+  scroll-behavior: smooth;
+}
+* { /* Reset the space of the webpage */
+   margin: 0;
+   padding: 0;
+}
+
+body {
+  height: 100%;
+  box-sizing: border-box;
+  background-color: white;
+
+  font-family: "Roboto", sans-serif; 
+  font-size: 20px;  
+  line-height: 1.5em;
+  color: black; 
+}
+/* Slideshow */
+.section {
+  background-color: #168AAD;
+  display: grid;
+  padding: 5%;
+  box-sizing: border-box;
+}
+
+.slideshowbg {
+  width: 100%;
+}
+
+.slide_item {
+  display:none;
+  width: 100%;
+}
+
+.slideshow-container {
+  width: 100%;
+  position: relative;
+  margin: auto;
+  transition: all 0.5s ease 0s;
+}
+
+/* Fading animation */
+.fade{
+  animation:fade 2s;
+}
+
+@keyframes fade {
+  from {opacity: 0} 
+  to {opacity: 1}
+}
+
+@keyframes appear_left {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+    
+  } 
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+    
+  }
+}
+
+.logo_image
+{
+  filter: grayscale(100%);
+}
+
+/*Quote Generator*/
+.quotecontainer {
+  display: grid;
+  box-sizing: border-box;
+}
+.quoteitem {
+  width: 100%;
+  position: relative;
+  margin: auto;fact
+}
+/*scroll to top button*/
+.scrollTop {
+  background-color: #1E6091;
+  cursor: pointer;
+  color: white;
+  text-align: center;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  padding: 10px 15px;
+  transition: all 0.5s ease 0s;
+}
+.scrollTop:hover {
+color: white;
+  background-color: #168AAD;
+}
+
+header {
+  padding-top: 50px;   
+  padding-left: 30%;
+  padding-right: 30%;
+  margin: 1px;         
+}
+
+main { 
+  padding-top: 25px;      
+  padding-bottom: 50px;
+  padding-left: 100px;
+  padding-right: 100px;
+ 
+  margin-left: 10%;
+  margin-right: 10%;          
+  
+}
+.learnbtn {
+  display: inline-block;
+  text-decoration: none;
+  color: #000000;
+  border: 3px solid #000000;
+  padding: 15px 25px;
+  margin-right: 10px;
+  margin-top: 3em;
+  font-size: 20px;
+  background: #D9ED92;
+  position: relative;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.learnbtn:hover {
+  color: #ffff;
+  background: #52B69A;
+  transition: 0.5s;
+}
+.helpbtn {
+  display: inline-block;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #000000;
+  border: 3px solid #000000;
+  padding: 15px 25px;
+  margin-left: 10px;
+  margin-top: 3em;
+  font-size: 20px;
+  font-weight: bold;
+  background: #D9ED92;
+  position: relative;
+}
+
+.helpbtn:hover {
+  color: #ffff;
+  background: #52B69A;
+  transition: 0.5s;
+}
+/* STYLE TEXT */
+h1 {
+  font-family: "Roboto Mono", sans-serif;
+  font-size: 50px;
+  text-align: center;
+  color: #D9ED92;
+  line-height: 90px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: "Roboto Mono", sans-serif;
+  font-size: 35px;
+  text-align: center;
+  color: #99D98C;
+  line-height: 1.3em;
+  letter-spacing: 3px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+h3 {
+  font-family: "Roboto Mono", sans-serif;
+  font-size: 25px;
+  text-align: center;
+  color: #52B69A;
+  line-height: 1.3em;
+  padding-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.subtitle{
+  text-align: center;
+  font-size: 25px;
+  
+  padding-top: 20px;
+}
+
+.attribution {
+  font-size: 14px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.tab {
+  padding-left: 5%;
+  text-indent: 40px;
+  padding-bottom: 2%;
+  padding-right: 5%;
+}
+
+/* STYLE NAV BAR */
+
+.logo {
+  display: inline;
+  width: 3.5em;
+  height: 3.5em;
+  margin: 0;
+  float: left;
+}
+ul.nav-bar {
+  text-align: center;
+  list-style: none;
+  background-color: #99D98C;
+  overflow: hidden;
+}
+li.nav-item  {
+  display: inline;
+  float: right;
+  padding: 20px;
+}
+li.nav-item a {
+  font-size: 20px;
+  color: #1E6091;
+  padding-top: 14px;
+  padding-right: 16px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+li.nav-item a:hover {
+  background-color: #168AAD;
+  color: white;
+  transition: 0.5s;
+}
+
+#cover {
+  background-image: url("Images/Environment.jpg");
+  height: 100%;
+  /* Center and scale the image */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 20%;
+  padding-bottom: 20%;
+  text-align: center;
+}
+
+#background-about{
+  background-image: url("Images/Leaves.jpg");
+  height: 100%;
+  /* Center and scale the image */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: auto;
+  padding-top: 10%;
+  padding-bottom: 10%;
+  text-align: center;
+}
+#background-learn {
+  background-image: url("Images/Forest.jpg");
+  height: 100%;
+  /* Center and scale the image */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: auto;
+  padding-top: 10%;
+  padding-bottom: 10%;
+  text-align: center;
+}
+#background-help {
+  background-image: url("Images/volunteer.jpg");
+  height: 100%;
+  /* Center and scale the image */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 10%;
+  padding-bottom: 10%;
+  text-align: center;
+}
+
+.subpageBG {
+  background-image: url("Images/forestgreen.png");
+  height: 100%;
+  /* Center and scale the image */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: auto;
+  padding-top: 10%;
+  padding-bottom: 10%;
+  text-align: center;
+}
+
+/* STYLE BUTTONS */
+#quoteBtn {
+  background: #99D98C;
+  border-style: none;
+  display: inline-block;
+  position: relative;
+  padding: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 37.5%;
+  width: 25%;
+  color: #000000;
+  text-align: center;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+#quoteBtn:hover {
+  background: #D9ED92;
+  transition: 0.3s;
+}
+
+.subtopicbtn {
+  background: #99D98C;
+  border-style: none;
+  display: block;
+  text-decoration: none;
+  padding: 15px;
+  margin-top: 1em;
+  margin-left: auto;
+  margin-right: auto;
+  width: 68%;
+  color: #000000;
+  text-align: center;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* STYLE GENERATE A QUOTE KEY FEATURE */
+
+#quote {
+  border-style: none;
+  padding: 15px;
+  margin-top: 30px;
+  margin-left: 15%;
+  margin-right: 15%;
+  font-family: "Roboto Mono", sans-serif;
+  font-size: 2em;
+  text-align: center;
+  line-height: 1.2em;
+  color: #1E6091;
+
+}
+
+/* Resource Page layout */
+.contain-item img {
+  display: block;      
+  width: 75%;          
+  height: auto;        
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.containerrow {      
+  display: flex;       
+  flex-direction: row; 
+  flex-wrap: nowrap;
+  text-align: center;
+} 
+
+.contain-item {           
+  flex-basis: 100%;    
+  margin: 1%;          
+}
+
+.imgcontainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  margin-top: 5%;
+  margin-bottom: 5%;
+  justify-content: center;
+}
+
+.img-area {
+  text-align: center;
+  color: black;
+  position: relative;
+  width: 100%;
+}
+
+.img-area img {
+  width: 20%;
+  height: auto;
+}
+
+.img-area p{
+  width: 45%;
+  margin: auto;
+}
+
+/*Help Columns*/
+
+.helpcontainer {
+  margin-left: 5%;
+  width: 95%;
+  justify-content: center;
+}
+
+.helpcolumn {
+  width: 45%;
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-bottom: 1em;
+}
+
+.helpcolumn {
+  display: inline-block;
+  line-height: 2em;
+}
+
+/* MEDIA QUERIES  - Includes Make it responsive Key Feature */
+@media screen and (max-width: 850px) { /* Breakpoint 1 */
+  .flex-container {
+    flex-wrap: wrap; 
+  }
+
+  header {
+    padding-left: 20%;
+    padding-right: 20%;
+  }
+
+  main { 
+  margin-left: 5%;
+  margin-right: 5%;          
+  }
+
+}
+
+.footer {
+  background-color: black;
+  margin: 0;
+  box-sizing: border-box;
+  padding: 70px 0;
+}
+.container {
+  margin: auto;
+  max-width: 1170px;
+}
+ul {
+  list-style: none;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.column {
+  width: 20%;
+  padding: 0 25px;
+}
+.column h4 {
+  font-size: 20px;
+  color: white;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  position: relative;
+}
+.column h4::before {
+  content:'';
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  background-color:#99D98C;
+  height: 2px;
+  box-sizing: border-box;
+  width: 80px;
+}
+
+.column ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
